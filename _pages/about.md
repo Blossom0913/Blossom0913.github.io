@@ -8,20 +8,13 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 <div data-lang="en" markdown="1">
 # About Me
 
-Hello! I'm **Xutian Chen**, a passionate student and researcher in the field of Artificial Intelligence and Machine Learning. I am currently pursuing my Master's degree in Artificial Intelligence at [Beihang University](https://www.buaa.edu.cn/), having graduated with a Bachelor's degree in Artificial Intelligence from [Jinan University](https://www.jnu.edu.cn/).
+Hello! I'm **Xutian Chen**, a master's student in artificial intelligence at [Beihang University](https://www.buaa.edu.cn/), and earned my bachelor's degree in artificial intelligence from [Jinan University](https://www.jnu.edu.cn/).
 
-My research interests lie in the intersection of **AI for Bio&Chem**, **Diffusion Models**, **LLM Inference Acceleration**, and **Autonomous Vehicle Path Planning**. I am always open to appropriate opportunities in research and tech industries, and I am excited about how GenAI can be applied to revolutionize specific problems in any domain.
+My research interests lie in the intersection of **AI for biology and chemistry**, **Diffusion Models**, **LLM Inference Acceleration**, and **Autonomous Vehicle Path Planning**.
 
 **My Advisors**: During my undergraduate studies at Jinan University, I was fortunate to be advised by [Lecturer Deping Li](https://sisse.jnu.edu.cn/2021/0528/c12456a625793/page.htm), whose research focuses on intelligent visual perception, including 3D object pose estimation, point cloud processing, visual foundation models, SLAM, and robotic visual perception. At Beihang University, I am fortunate to be advised by [Prof. Huijie Zhao](https://iai.buaa.edu.cn/info/1013/1032.htm), whose research covers multi/hyperspectral intelligent perception, multi-modal perception and data fusion, and 3D visual perception and data processing, and [Associate Prof. Na Li](https://iai.buaa.edu.cn/info/1013/1035.htm) of the School of Artificial Intelligence.
 
@@ -44,7 +37,7 @@ My research interests lie in the intersection of **AI for Bio&Chem**, **Diffusio
 
 你好，我是 **陈旭天**，专注于人工智能与机器学习方向的学习与研究。目前我在[北京航空航天大学](https://www.buaa.edu.cn/)攻读人工智能硕士学位，本科毕业于[暨南大学](https://www.jnu.edu.cn/)人工智能专业。
 
-我的研究兴趣主要包括 **AI for Bio&Chem**、**扩散模型**、**大语言模型推理加速** 和 **自动驾驶路径规划**。我持续关注科研与产业实践中的合适机会，也对生成式 AI 在不同领域中的落地应用充满兴趣。
+我的研究兴趣主要包括 **面向生物与化学的人工智能**、**扩散模型**、**大语言模型推理加速** 和 **自动驾驶路径规划**。
 
 **导师信息**：在暨南大学本科期间，我有幸在[李德平老师](https://sisse.jnu.edu.cn/2021/0528/c12456a625793/page.htm)指导下开展研究，其方向包括智能视觉感知、三维目标位姿估计、点云处理、视觉基础模型、SLAM 与机器人视觉感知。在北航期间，我有幸接受[赵慧洁教授](https://iai.buaa.edu.cn/info/1013/1032.htm)与人工智能学院[李娜副教授](https://iai.buaa.edu.cn/info/1013/1035.htm)的指导，研究方向涵盖多/高光谱智能感知、多模态感知与数据融合、三维视觉感知与数据处理等。
 
@@ -117,7 +110,7 @@ My research interests lie in the intersection of **AI for Bio&Chem**, **Diffusio
 *Research Intern | 2025.02 - 2025.09 | Zhuhai, China*
 
 - Large-Scale Computational Framework: Engineered a parallel computing framework deployed on a 4-GPU (RTX 2080Ti) cluster, successfully processing 43.8 million molecular docking tasks to accelerate drug discovery pipelines. Source code: [Dock Repository](https://github.com/Blossom0913/Dock).
-- Algorithm Research & Benchmarking: Designed an experimental framework and benchmark dataset for rat social and aggressive behavior classification, using DeepLabCut for keypoint labeling; conducted comparative experiments on LightGBM, LSTM, CNN, and GMM models to evaluate performance. Project code: [Mouse-Behavior-Classifier-Train](https://blossom0913.github.io/Mouse-Behavior-Classifier-Train/). This work was published as **co-first author** in *Scientific Data*: ["A Benchmark Dataset for Rat Social and Aggressive Behavior Classification"](https://doi.org/10.1038/s41597-026-07888-8).
+- Algorithm Research & Benchmarking: Designed an experimental framework and benchmark dataset for rat social and aggressive behavior classification, using DeepLabCut for keypoint labeling; conducted comparative experiments on LightGBM, LSTM, CNN, and GMM models to evaluate performance. [Project website](https://blossom0913.github.io/Mouse-Behavior-Classifier-Train/). This work was published as **co-first author** in *Scientific Data*: ["A Benchmark Dataset for Rat Social and Aggressive Behavior Classification"](https://doi.org/10.1038/s41597-026-07888-8).
 - System Development: Contributed to the development of a multi-robot path planning system and a lightweight task management platform, resulting in 2 software copyright registrations (Top-3 Author).
 
 ### Multi-agent Path Planning | Jinan University
@@ -136,7 +129,7 @@ My research interests lie in the intersection of **AI for Bio&Chem**, **Diffusio
 ### ASC2022 Student Supercomputer Challenge
 *Team Member | 2021.11 - 2022.06 | Zhuhai, China*
 
-- **Project goal**: Under limited compute (8× Tesla V100 16GB) and power constraints, pre-train a 4.7B-parameter Yuan-1.0 language model and achieve a **55% training speedup** (from 45h to 28h).
+- **Project goal**: Under limited compute (8× Tesla V100 16GB) and power constraints, pre-train a 4.7B-parameter Yuan-1.0 language model and reduce training time **from 45 to 28 hours** (about 38%).
 - **Memory optimization**: Led application of **ZeRO-Offload** and **ZeRO Stage 1** to offload model states (parameters, gradients, optimizer states) to CPU memory, enabling training of a 4.7B model on 8×16GB GPUs and resolving CUDA OOM issues.
 - **Parallel & acceleration strategy**: Deployed **Megatron-DeepSpeed** and designed a hybrid parallel scheme with **4-way tensor parallelism + 2-way pipeline parallelism**, improving throughput from **4.08 → 4.66 samples/s** compared with pure 8-way tensor parallelism.
 - **Engineering optimizations**: Adopted mixed precision training (AMP), built PyTorch with Intel MKL, and used DeepSpeed's CPU Adam to optimize CPU offload computation and communication.
@@ -162,7 +155,7 @@ My research interests lie in the intersection of **AI for Bio&Chem**, **Diffusio
 *科研实习生 | 2025.02 - 2025.09 | 中国珠海*
 
 - 大规模计算框架：在 4 GPU（RTX 2080Ti）集群上搭建并行计算框架，完成 4380 万分子对接任务处理，加速药物发现流程。代码仓库：[Dock Repository](https://github.com/Blossom0913/Dock)。
-- 算法研究与基准：使用 DeepLabCut 进行关键点标注，构建大鼠社交与攻击行为分类实验框架与基准数据集，并对 LightGBM、LSTM、CNN、GMM 等模型开展对比实验。项目代码：[Mouse-Behavior-Classifier-Train](https://blossom0913.github.io/Mouse-Behavior-Classifier-Train/)。成果以**共同一作**发表于 *Scientific Data*：["A Benchmark Dataset for Rat Social and Aggressive Behavior Classification"](https://doi.org/10.1038/s41597-026-07888-8)。
+- 算法研究与基准：使用 DeepLabCut 进行关键点标注，构建大鼠社交与攻击行为分类实验框架与基准数据集，并对 LightGBM、LSTM、CNN、GMM 等模型开展对比实验。[项目主页](https://blossom0913.github.io/Mouse-Behavior-Classifier-Train/)。成果以**共同一作**发表于 *Scientific Data*：["A Benchmark Dataset for Rat Social and Aggressive Behavior Classification"](https://doi.org/10.1038/s41597-026-07888-8)。
 - 系统开发：参与多机器人路径规划系统与轻量级任务管理平台开发，获 2 项软件著作权（前三作者）。
 
 ### 多智能体路径规划 | 暨南大学
@@ -178,7 +171,7 @@ My research interests lie in the intersection of **AI for Bio&Chem**, **Diffusio
 ### ASC2022 世界大学生超算竞赛
 *队员 | 2021.11 - 2022.06 | 中国珠海*
 
-- **项目目标**：在受限算力（8× Tesla V100 16GB）和功耗约束下，完成 47 亿参数 Yuan-1.0 模型预训练，并实现 **55% 训练提速**（45h → 28h）。
+- **项目目标**：在受限算力（8× Tesla V100 16GB）和功耗约束下，完成 47 亿参数 Yuan-1.0 模型预训练，并将训练耗时**从 45 小时缩短至 28 小时**（约减少 38%）。
 - **显存优化**：主导应用 **ZeRO-Offload** 与 **ZeRO Stage 1**，将参数、梯度、优化器状态卸载至 CPU 内存，使 4.7B 模型可在 8×16GB GPU 上训练并解决 CUDA OOM。
 - **并行与加速策略**：部署 **Megatron-DeepSpeed**，设计 **4 路张量并行 + 2 路流水并行**混合方案，相较纯 8 路张量并行，吞吐从 **4.08 提升至 4.66 samples/s**。
 - **工程优化**：采用混合精度训练（AMP），使用 Intel MKL 编译 PyTorch，并结合 DeepSpeed CPU Adam 优化 CPU 卸载计算与通信。
@@ -236,7 +229,7 @@ My research interests lie in the intersection of **AI for Bio&Chem**, **Diffusio
 
 - Designed and built a time management APP from scratch
 - Learned **Version Control Systems (VCS)**, **Event Response** and basic debugging tools in Android Studio
-- Designed **UI/UX** with ViewPage2, TabLayout and Fragment independently
+- Designed **UI/UX** with ViewPager2, TabLayout and Fragment independently
 - Source code: [Blossom0913/PlayTask](https://github.com/Blossom0913/PlayTask)
 </div>
 
@@ -255,7 +248,7 @@ My research interests lie in the intersection of **AI for Bio&Chem**, **Diffusio
 
 - 从零设计并开发时间管理 APP
 - 在 Android Studio 中实践 **版本控制系统（VCS）**、**事件响应机制** 与基础调试工具
-- 独立完成基于 ViewPage2、TabLayout、Fragment 的 **UI/UX** 设计
+- 独立完成基于 ViewPager2、TabLayout、Fragment 的 **UI/UX** 设计
 - 源码地址：[Blossom0913/PlayTask](https://github.com/Blossom0913/PlayTask)
 </div>
 
