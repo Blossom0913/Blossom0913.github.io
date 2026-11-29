@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Xutian Chen"
-description              : "I'm currently learning: Generative AI, Reinforcement Learning, Model Inference Acceleration"
+description              : "Academic homepage of Xutian Chen, a master's student in artificial intelligence at Beihang University."
 repository               : "Blossom0913/Blossom0913.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -45,7 +45,7 @@ author:
   lastfm           :
   linkedin         : "https://www.linkedin.com/in/%E6%97%AD%E5%A4%A9-%E9%99%88-b73586354/" # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : "https://orcid.org/my-orcid?orcid=0009-0001-7817-9691" # e.g., "https://orcid.org/xxxx"
+  orcid            : "https://orcid.org/0009-0001-7817-9691" # e.g., "https://orcid.org/xxxx"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
